@@ -15,7 +15,7 @@ int main() {
     int dsum=0;
     int c=0;
     while(n>0){
-        dsum=dsum*10+n%10;
+        dsum=dsum+n%10;
         n/=10;
         c++;
     }
