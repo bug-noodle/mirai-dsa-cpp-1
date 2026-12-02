@@ -4,11 +4,17 @@
 using namespace std;
 
 int main() {
-    double x,y;
-    cin>>x>>y;
+    double x, y;
+    if (!(cin >> x >> y)) {
+        cout << "invalid";
+        return 0;
+    }
     char ch;
-    cin>>ch;
-    int result;
+    if (!(cin >> ch)) {
+        cout << "invalid";
+        return 0;
+    }
+    double result;
 
     switch (ch)
     {
@@ -26,8 +32,11 @@ int main() {
         result=x*y;
         cout<<result;
         break;
-    
     case '/':
+        if (y == 0) {
+            cout << "invalid";
+            break;
+        }
         result=x/y;
         cout<<result;
         break;
